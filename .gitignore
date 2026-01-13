@@ -45,9 +45,9 @@ instance/
 
 # Model files (large files, consider if you want to track them)
 # Uncomment if you don't want to track model files
-# *.pt
-# *.pth
-# *.onnx
+*.pt
+*.pth
+*.onnx
 
 # Temporary files
 *.tmp
