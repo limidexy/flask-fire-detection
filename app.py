@@ -25,8 +25,7 @@ socketio = SocketIO(app, cors_allowed_origins="*", async_mode='threading')
 MODELS = {
     "火焰检测模型": ("D:/learn/flask/factory.pt", "YOLO"),  # (模型路径, 模型类型)
     "YOLOv8n": ("yolov8n.pt", "YOLO"),
-    "YOLOv11n": ("yolo11n.pt", "YOLO"),
-    "SAM3分割模型": ("sam2_l.pt", "SAM")  # SAM模型
+    "YOLOv11n": ("yolo11n.pt", "YOLO")
 }
 current_model_name = "火焰检测模型"
 model = YOLO(MODELS[current_model_name][0])
